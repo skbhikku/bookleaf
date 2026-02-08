@@ -1,0 +1,113 @@
+{
+  "authors": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "email": "priya@email.com",
+      "bank": {
+        "accountNumber": "1234567890",
+        "ifsc": "HDFC0001234"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Rahul Verma",
+      "email": "rahul@email.com",
+      "bank": {
+        "accountNumber": "0987654321",
+        "ifsc": "ICIC0005678"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Anita Desai",
+      "email": "anita@email.com",
+      "bank": {
+        "accountNumber": "5678901234",
+        "ifsc": "SBIN0009012"
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Silent River",
+      "authorId": 1,
+      "royaltyPerSale": 45
+    },
+    {
+      "id": 2,
+      "title": "Midnight in Mumbai",
+      "authorId": 1,
+      "royaltyPerSale": 60
+    },
+    {
+      "id": 3,
+      "title": "Code & Coffee",
+      "authorId": 2,
+      "royaltyPerSale": 75
+    },
+    {
+      "id": 4,
+      "title": "Startup Diaries",
+      "authorId": 2,
+      "royaltyPerSale": 50
+    },
+    {
+      "id": 5,
+      "title": "Poetry of Pain",
+      "authorId": 2,
+      "royaltyPerSale": 30
+    },
+    {
+      "id": 6,
+      "title": "Garden of Words",
+      "authorId": 3,
+      "royaltyPerSale": 40
+    }
+  ],
+  "sales": [
+    {
+      "bookId": 1,
+      "copies": 25,
+      "date": "2025-01-05"
+    },
+    {
+      "bookId": 1,
+      "copies": 40,
+      "date": "2025-01-12"
+    },
+    {
+      "bookId": 2,
+      "copies": 15,
+      "date": "2025-01-08"
+    },
+    {
+      "bookId": 3,
+      "copies": 60,
+      "date": "2025-01-03"
+    },
+    {
+      "bookId": 3,
+      "copies": 45,
+      "date": "2025-01-15"
+    },
+    {
+      "bookId": 4,
+      "copies": 30,
+      "date": "2025-01-10"
+    },
+    {
+      "bookId": 5,
+      "copies": 20,
+      "date": "2025-01-18"
+    },
+    {
+      "bookId": 6,
+      "copies": 10,
+      "date": "2025-01-20"
+    }
+  ],
+  "withdrawals": [
+  ]
+}
